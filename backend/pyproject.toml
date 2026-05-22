@@ -1,0 +1,18 @@
+[project]
+name = "rag-pdf-qa-backend"
+version = "0.1.0"
+description = "Backend para RAG multimodal en PDFs técnicos"
+requires-python = ">=3.10"
+
+[tool.poetry.dependencies]
+python = ">=3.10"
+fastapi = "^0.111.0"
+uvicorn = { extras = ["standard"], version = "^0.23.0" }
+python-multipart = "^0.0.6"
+python-dotenv = "^1.0.0"
+PyMuPDF = "^1.22.5"
+pdfplumber = "^0.10.2"
+chromadb = "^0.4.0"
+openai = "^1.8.0"
+markdown = "^3.5.4"
+pydantic = "^2.11.0"
